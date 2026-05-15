@@ -1,0 +1,15 @@
+{
+  "name": "hoop-codex-pet",
+  "version": "1.0.0",
+  "description": "Hoop, a basketball Codex desktop pet with a deployable web preview page.",
+  "license": "MIT",
+  "scripts": {
+    "build:pet-zip": "bash scripts/build-pet-install-zip.sh",
+    "build:cowork-zip": "bash scripts/build-cowork-zip.sh",
+    "start": "node server.js",
+    "health": "node -e \"fetch('http://127.0.0.1:' + (process.env.APP_PORT || process.env.PORT || 3000) + '/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))\""
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
